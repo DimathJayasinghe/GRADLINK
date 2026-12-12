@@ -11,7 +11,7 @@ Drive: https://drive.google.com/drive/folders/1PDdmDRLac5_xTXm038eB93AvF7ZqrlT8?
 
 ## 📌 Project Overview
 
-GRADLINK is a year-long academic group project by four UCSC undergraduates. The platform is being built from **scratch** using **vanilla HTML, CSS, JavaScript, PHP**, and **MySQL**, without using any frameworks or libraries.
+GRADLINK is a year-long academic group project by four UCSC undergraduates. The platform is being built from **scratch** using **vanilla HTML, CSS, JavaScript, PHP**, and **MySQL**, with no frameworks. The only third-party libraries are minor ones approved by our supervising lecturer (PHPMailer for email).
 
 It aims to:
 - Foster alumni-student collaboration
